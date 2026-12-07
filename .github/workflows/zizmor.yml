@@ -40,7 +40,7 @@ jobs:
 
       - name: Run zizmor on pull request
         if: github.event_name == 'pull_request_target'
-        uses: zizmorcore/zizmor-action@45d7276c9ca790aabd705e31ca99c6185c3e76dd # v0.8.1
+        uses: zizmorcore/zizmor-action@1b4550e929643b8b26a62303c6bd64814271a4f1 # v0.9.2
         with:
           advanced-security: false
           annotations: true
@@ -49,11 +49,11 @@ jobs:
           inputs: pull-request/.github
           min-severity: medium
           persona: auditor
-          version: 1.32.0
+          version: 1.33.1
 
       - name: Run zizmor on main
         if: github.event_name == 'push'
-        uses: zizmorcore/zizmor-action@45d7276c9ca790aabd705e31ca99c6185c3e76dd # v0.8.1
+        uses: zizmorcore/zizmor-action@1b4550e929643b8b26a62303c6bd64814271a4f1 # v0.9.2
         with:
           advanced-security: false
           annotations: true
@@ -62,4 +62,4 @@ jobs:
           inputs: trusted/.github
           min-severity: medium
           persona: auditor
-          version: 1.32.0
+          version: 1.33.1
