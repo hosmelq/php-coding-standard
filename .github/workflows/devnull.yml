@@ -16,7 +16,7 @@ jobs:
 
     steps:
       - name: Commit to /dev/null
-        uses: nunomaduro/dev-null.sh/.github/actions/commit@2ef29e77d360b7e53ce5de1376d002ae1a7e5727 # production
+        uses: nunomaduro/dev-null.sh/.github/actions/commit@baa02bbf990bbfc108072db9459e32718f151fb5 # production
         with:
           body: |
             ${{ github.event.repository.name }} ${{ github.event.release.tag_name }} is out.
